@@ -1,4 +1,4 @@
-# 
+# Inteligente Adobe Premiere Pro para PC scripts é o melhor Adobe Premiere Pro para PC scripts com predefinições de exportação e processamento em lote. Seguro, confiável e otimizado
 
 
 
